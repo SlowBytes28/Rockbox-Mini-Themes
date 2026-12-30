@@ -1,0 +1,13 @@
+Mini Plus / Mini Studio / Mini Studio Outline 1.1
+Adaptaciones de SlowBytes28, sobre Oscar y Oscar cover de Remo Hofer (2022).
+Originales:
+https://themes.rockbox.org/index.php?themeid=3280&target=ipodmini2g
+https://themes.rockbox.org/index.php?themeid=3281&target=ipodmini2g
+Inspiración visual: !trA mublA oN !spoO de sushiwt (2025):
+https://github.com/sushiwt/ipod-mini-rockbox-themes/
+Licencia de las adaptaciones de temas (CFG, WPS, SBS, imágenes): CC BY-SA 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+La plantilla de subida oficial de Rockbox vigente en 2022 y 2025 exigía esa licencia:
+https://github.com/Rockbox/themesite/blob/740a749805076dad192778fed8af341c4bc1e4e1/private/templates/upload.tpl
+Cambios: variantes Text/Cover/Vinyl, barra de tiempo y metadatos, reloj de menú en Studio y Outline, selector y animación de vinilo originales.
+Fuentes tipográficas: se distribuyen con SUS licencias separadas en FUENTES-LICENCIA.txt.
