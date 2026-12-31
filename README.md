@@ -28,6 +28,12 @@ Tres familias: **Mini Plus**, **Mini Studio** y **Mini Studio Outline**, cada un
 
 Las capturas son de pruebas del simulador de Rockbox, no fotografías del iPod. Los temas se prepararon para 4.0; falta confirmar la ejecución del paquete final en hardware físico.
 
+### Guía ilustrada de instalación
+
+Instalación de Contrast o Mini Collection; no requiere cambiar el firmware. La prueba física sigue pendiente.
+
+![Guía ilustrada: extraer Contrast o Mini Collection, fusionar .rockbox y seleccionar el tema en Settings → Theme Settings → Browse Theme Files.](assets/rockbox-mini-themes-instalacion.gif)
+
 ## Créditos
 
 - Contrast: gráficos y diseño originales de SlowBytes28; fuentes de terceros con sus [licencias incluidas](credits/Contrast-FUENTES.txt).
